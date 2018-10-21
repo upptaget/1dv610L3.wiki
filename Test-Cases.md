@@ -1,5 +1,8 @@
 # Test Cases
 
+Username for logging in: test
+Password for logging in: testar
+
 ## Test case 1.1 - User with posts logs in
 The user gets presented with its saved posts when logged in.
 
