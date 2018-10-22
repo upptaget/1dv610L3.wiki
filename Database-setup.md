@@ -3,7 +3,7 @@ You also need to add a document to the root folder called "`databaseConnectionVa
 
 ### **Guide to database setup:**
 
-**1. Create a new or use an existing sql-database.**
+** 1. Create a new or use an existing sql-database.**
 
 **2. Create a table for the users. Name it "users" The table should contain: **
 -  A row named "name" of the type VARCHAR
